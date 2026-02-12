@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: product-service
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/product-service
+    username: root
+    password: Mukhtar
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+       # dialect: org.hibernate.dialect.MySQL8Dialect
+
+server:
+  port: 8082
